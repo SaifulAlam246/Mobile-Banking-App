@@ -24,6 +24,10 @@ document.getElementById("cashout-btn").addEventListener("click", function () {
     alert("invalid Pin");
     return;
   }
+  transactions.push({
+    type: "cashout",
+    amount: cashoutAmount
+  })
 });
 
 // document.getElementById("cashout-btn").addEventListener("click", function () {

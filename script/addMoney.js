@@ -22,9 +22,14 @@ document.getElementById("add-money-btn").addEventListener("click", function () {
          ${bankAccount} 
          at ${new Date()}`);
     setBalance(newBalance);
-  } else {
+  } 
+  else {
     alert("Invalid Pin");
 
     return;
   }
+  transactions.push({
+    type: "Add Money",
+    amount: amount
+  })
 });
